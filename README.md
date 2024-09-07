@@ -12,3 +12,9 @@ Markdown write-ups for challenges with reproducible, corroborated solutions.
 | [CJ](./CJ.md) | Misc | C macro expansion and parser/sandbox confusion |
 | [Client Side Programming](./Client-Side-Programming.md) | Web | Hardcoded JWT secret and claim mass assignment |
 | [The Library](./The-Library.md) | Web | Dynamic LINQ expression injection |
+
+## Scripts and artifacts
+
+- [`KEYS.md`](./KEYS.md) - local key inventory
+- [`scripts/`](./scripts/) - challenge-specific solvers and analysis scripts
+- [`artifacts/`](./artifacts/) - selected source and challenge artifact copies
